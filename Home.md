@@ -13,3 +13,6 @@ https://www.youtube.com/watch?v=JTVVhuk2BHw&feature=youtu.be
 https://www.youtube.com/watch?v=
 ## Comment fonctionne les mises à jour, les tests et aussi les modification apportés au niveau de la page entreprises:
 https://youtu.be/d43bm2nMICI
+
+## Comment on sécurise l'authentification (LocalStorage vers Cookies)
+[documentation.md](https://github.com/user-attachments/files/27423377/documentation.md)
